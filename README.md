@@ -1,12 +1,14 @@
 ## Hi there 👋
 
+
+
 - 😄 Pronouns: he/him
 - 🌱 I’m currently learning more Python and SQL for data analysis, and more docker and linux sys admin stuff for data engineering, homelabbing, etc. 
 - 👯 I’m looking to collaborate on anything that makes the world a better place! 
 - 🤔 I’m looking for mentors and people to speak French, Spanish, and/or Dutch with. 
-- 📫 How to reach me: My contact form on bennadell.com!
+- 📫 How to reach me: [My contact form on bennadell.com](https://bennadell.com/#contact)!
 
-## Short Courses
+## Courses
 | Course Title | Date | Link |
 | :--- | :--- | :--- |
 | Python Toolbox | Oct 2026 |  <a href="https://www.datacamp.com/completed/statement-of-accomplishment/course/3e412cd0456227db8947908301563731693036c8"><img src="/imgs/statement-of-accomplishment-python-toolbox.png" width="150" alt="DataCamp Certification"></a> |
